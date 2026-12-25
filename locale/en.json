@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Zhike · Smart Course",
+    "description": "Build a local course library from one or more textbooks. Select exact textbook sections to generate study plans, handouts, lesson plans, practice exams, and source-cited Q&A. Supports PDF, DOCX, TXT and Markdown (text-based, up to 20 MB each), editable and printable outputs, notes and progress. Open it from the「知课 · 智能课程」sidebar entry. Without an AI model it offers a limited offline mode; AI requests use the model selected in the plugin's AI settings and send the selected textbook excerpts to that model."
+  }
+}

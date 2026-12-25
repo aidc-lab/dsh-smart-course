@@ -1,0 +1,5 @@
+# dsh-smart-course bundle patch. The host plugin owns the API routes and the
+# browser plugin registers the course workbench in the conversation sidebar.
+- insert:
+    - id: smart-course
+      name: 'dsh-smart-course'
